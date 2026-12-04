@@ -1,0 +1,6 @@
+archivo,ubicacion,tamano_mb,cifrado,ultima_prueba_de_restauracion
+portal_2025-09-30.sql.gz,raiz_web_del_portal,412,no,nunca
+portal_2026-03-31.sql.gz,raiz_web_del_portal,468,no,nunca
+wp-config.php.bak,raiz_web_del_portal,0.01,no,no_aplica
+citas_export_2026-08.csv,raiz_web_del_portal,1.9,no,no_aplica
+portal_diario.sql.gz,mismo_servidor_fuera_de_la_raiz_web,471,no,nunca

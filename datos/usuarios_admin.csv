@@ -1,0 +1,7 @@
+usuario,rol,doble_factor,cuenta_generica,fecha_de_cese,ultimo_acceso
+admin,administrador,no,si,-,2026-11-08
+websur,administrador,no,si,-,2026-11-09
+admin_pruebas,administrador,no,si,-,2026-10-30
+cli_sist01,editor,no,no,-,2026-11-05
+wsr_dev03,administrador,no,no,2026-05-31,2026-08-14
+cli_com02,editor,no,no,-,2026-11-07

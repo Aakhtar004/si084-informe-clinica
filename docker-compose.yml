@@ -1,0 +1,30 @@
+# Réplica del canal digital de la Clínica Santa Lucía al 10/11/2026, fecha del trabajo de campo.
+# Solo escucha en 127.0.0.1. No la modifiques.
+name: clinica-replica-u3
+
+services:
+  portal:
+    image: nginx:1.20-alpine
+    container_name: csl3_portal
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - ./infraestructura/portal:/usr/share/nginx/html:ro
+      - ./infraestructura/nginx/portal.conf:/etc/nginx/conf.d/default.conf:ro
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
+      interval: 3s
+      retries: 10
+
+  pruebas:
+    image: nginx:1.20-alpine
+    container_name: csl3_pruebas
+    ports:
+      - "127.0.0.1:8081:80"
+    volumes:
+      - ./infraestructura/pruebas:/usr/share/nginx/html:ro
+      - ./infraestructura/nginx/pruebas.conf:/etc/nginx/conf.d/default.conf:ro
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
+      interval: 3s
+      retries: 10
