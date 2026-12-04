@@ -34,12 +34,3 @@ Prevalecieron la autorización, el plan y el formato del examen. Los códigos AS
 
 La réplica representó el estado al 10/11/2026; la ejecución del examen no ocurrió en las fechas históricas de campo. Se distinguieron la corrección posterior del entorno de pruebas, el riesgo de MFA aceptado y las demás acciones todavía comprometidas.
 
-## Publicación
-
-Se verificó por API autenticada la cuenta Aakhtar004, repositorio público vacío, rama predeterminada main y permisos de escritura y administración. La inspección previa no detectó tokens, claves privadas ni contraseñas operativas; los archivos de respaldo de infraestructura son marcadores del examen. Los logs contienen IP y campos parcialmente ocultos: el estudiante confirmó expresamente que los datos del caso estaban autorizados para publicación íntegra. Las sesiones PRUEBA-A/B son las cuentas autorizadas de la réplica.
-
-El ZIP original, el prompt, la copia original del Word, las referencias descargadas y los diagnósticos externos no se incluyeron en este repositorio. Se incluyó íntegro el contenido exigido del paquete, sin excluir datos ni infraestructura.
-
-La revisión profesional y la subida del PDF al aula virtual corresponden al estudiante.
-
-El estudiante exportó manualmente el PDF desde Word durante esta sesión. Se revisaron sus 17 páginas renderizadas, los límites de página, los recuentos principales, los seis hashes de custodia y el vínculo de la carátula. La réplica se apagó con `docker compose down`, sin eliminar volúmenes ni otros servicios.
