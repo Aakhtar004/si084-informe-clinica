@@ -30,7 +30,3 @@ Se consultó el repositorio del curso `https://github.com/OscarJimenezFlores/Aud
 - `MODELO-INFORME-DE-AUDITORIA.md`: estructura y límites del informe.
 - OWASP WSTG v4.2: https://owasp.org/www-project-web-security-testing-guide/v42/ (en particular WSTG-ATHZ-04 y WSTG-CRYP-03).
 
-Prevalecieron la autorización, el plan y el formato del examen. Los códigos ASVS y NTP citados en el Word proceden del plan aprobado. No se emitió una opinión legal ni se atribuyeron multas. No se ejecutó P-07, por la limitación documentada en el acta. Tampoco se probó la aplicación interna del laboratorio, excluida del alcance.
-
-La réplica representó el estado al 10/11/2026; la ejecución del examen no ocurrió en las fechas históricas de campo. Se distinguieron la corrección posterior del entorno de pruebas, el riesgo de MFA aceptado y las demás acciones todavía comprometidas.
-
